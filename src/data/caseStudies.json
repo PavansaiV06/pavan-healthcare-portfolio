@@ -1,0 +1,62 @@
+[
+  {
+    "title": "AI-Assisted Clinical Documentation Workflow",
+    "summary": "Structured a human-validated documentation support workflow for clinical teams using AI scribe outputs, review checkpoints, and audit-ready documentation practices.",
+    "type": "AI workflow integration",
+    "highlights": ["AI positioned as documentation support", "Human validation built into each step", "Focus on usability, accuracy, and governance"]
+  },
+  {
+    "title": "Internal Claims Workflow Tracking System",
+    "summary": "Organized claims status, owner follow-up, payer actions, and aging visibility into a structured workflow for revenue cycle teams.",
+    "type": "Claims operations",
+    "highlights": ["Workflow tracking across claims stages", "Payer follow-up visibility", "Operational reporting for denials and aging"]
+  },
+  {
+    "title": "Customized Superbill & Revenue Cycle Optimization",
+    "summary": "Mapped encounter documentation, CPT, ICD-10, HCPCS, and payer requirements into a cleaner superbill workflow for coding and billing review.",
+    "type": "Revenue cycle",
+    "highlights": ["Specialty-specific superbill structure", "Coding support with human review", "Reduced ambiguity before claim submission"]
+  },
+  {
+    "title": "Prior Authorization & Payer Analytics Improvement",
+    "summary": "Analyzed prior authorization patterns, denial reasons, payer requirements, and turnaround gaps to support more consistent authorization workflows.",
+    "type": "Payer analytics",
+    "highlights": ["Payer portal and authorization tracking", "Denial reason categorization", "Actionable workflow improvement opportunities"]
+  },
+  {
+    "title": "Healthcare Operations Analytics & Forecasting Dashboard System",
+    "summary": "Designed analytics views for operational volume, productivity, bottlenecks, claims movement, and forecast-ready healthcare workflow monitoring.",
+    "type": "Healthcare BI",
+    "highlights": ["Power BI and Tableau-ready metrics", "Excel and SQL analysis foundation", "Forecasting support for planning decisions"]
+  },
+  {
+    "title": "Clinical Trial Operations & Research Data Coordination",
+    "summary": "Supported research coordination workflows through data tracking, documentation readiness, protocol awareness, and quality checks aligned with GCP practices.",
+    "type": "Clinical research",
+    "highlights": ["Research data coordination", "Documentation and study workflow support", "GCP-aware process discipline"]
+  },
+  {
+    "title": "Vascular Claims Recovery & Denial Root Cause Analysis",
+    "summary": "Reviewed vascular claims patterns to identify denial drivers, missing documentation, payer-specific issues, and recovery opportunities.",
+    "type": "Denials analysis",
+    "highlights": ["Root cause review for denials", "CPT and ICD-10 pattern analysis", "Recovery workflow prioritization"]
+  },
+  {
+    "title": "Skin Graft Authorization & Reimbursement Optimization",
+    "summary": "Structured authorization and reimbursement review for skin graft services with attention to payer criteria, documentation support, and claim readiness.",
+    "type": "Authorization strategy",
+    "highlights": ["Payer requirement mapping", "Documentation readiness checkpoints", "Reimbursement-focused workflow review"]
+  },
+  {
+    "title": "Patient Balance Communication & Collection Workflow",
+    "summary": "Improved patient balance communication structure with clearer status tracking, outreach prioritization, and CRM-supported follow-up practices.",
+    "type": "Patient financial workflow",
+    "highlights": ["Patient balance visibility", "Communication workflow structure", "CRM and outreach process support"]
+  },
+  {
+    "title": "HL7/FHIR Healthcare Interoperability & Data Standardization",
+    "summary": "Outlined healthcare data standardization workflows using HL7, FHIR, SNOMED CT, validation rules, and API integration concepts.",
+    "type": "Interoperability",
+    "highlights": ["HL7 and FHIR workflow awareness", "Terminology and data validation", "Standardized exchange and reporting readiness"]
+  }
+]

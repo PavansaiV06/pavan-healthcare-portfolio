@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Claims Workflow Tracking System",
+    "description": "A structured claims operations tracker for status, payer follow-up, denials, aging, owner assignment, and workflow visibility.",
+    "domain": "RCM Analytics"
+  },
+  {
+    "title": "Healthcare Operations Analytics & Forecasting Dashboard",
+    "description": "A BI dashboard concept for operational volumes, productivity trends, bottleneck detection, and forecast-supported planning.",
+    "domain": "Healthcare BI"
+  },
+  {
+    "title": "Customized Superbill + AI Coding Support",
+    "description": "A superbill workflow that aligns encounter details, CPT, ICD-10, HCPCS, payer rules, and AI-assisted coding suggestions with human validation.",
+    "domain": "Coding Support"
+  },
+  {
+    "title": "Pharmacy Prior Authorization & Denial Analytics Optimization",
+    "description": "A prior authorization and denial analytics workflow for payer criteria, portal tracking, turnaround monitoring, and denial reason review.",
+    "domain": "Prior Authorization"
+  },
+  {
+    "title": "AI-Assisted Clinical Documentation Workflow",
+    "description": "A documentation support workflow using AI scribe outputs, clinician review, quality checks, and governance practices for responsible use.",
+    "domain": "AI Workflow"
+  },
+  {
+    "title": "HL7/FHIR Healthcare Data Standardization",
+    "description": "A healthcare data standardization project covering HL7, FHIR, SNOMED CT, API integration, mapping, validation, and reporting readiness.",
+    "domain": "Interoperability"
+  },
+  {
+    "title": "Clinical Trial Operations & Research Data Coordination",
+    "description": "A research operations workflow for study tracking, documentation support, data quality checks, and GCP-aligned coordination.",
+    "domain": "Clinical Research"
+  }
+]

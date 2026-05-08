@@ -1,0 +1,385 @@
+{
+  "profile": {
+    "name": "Pavan Sai",
+    "location": "USA",
+    "brand": "Healthcare Systems & Data Intelligence",
+    "identity": "Clinical Operations | Healthcare Analytics | AI Workflow Integration",
+    "summary": "Healthcare systems and data intelligence portfolio focused on clinical operations, healthcare analytics, informatics workflows, revenue cycle intelligence, interoperability, and responsible AI-assisted workflow integration.",
+    "linkedin": "https://www.linkedin.com/in/seshasaipavan/",
+    "github": "https://github.com/PavansaiV06",
+    "email": "Email available upon request",
+    "phone": "Phone available upon request",
+    "resume": "#"
+  },
+  "roles": [
+    "Healthcare Data Analyst",
+    "Clinical Informatics Analyst",
+    "RCM Intelligence Analyst",
+    "HL7/FHIR Analyst",
+    "Clinical Research Operations",
+    "AI Workflow Systems"
+  ],
+  "targetRoles": [
+    "Healthcare Data Analyst",
+    "Healthcare Business Analyst",
+    "Clinical Informatics Analyst",
+    "Healthcare Informatics Analyst",
+    "Clinical Research Coordinator",
+    "Clinical Research Associate",
+    "RCM Analyst",
+    "Claims Analyst",
+    "HIM / ROI Specialist",
+    "EHR Analyst",
+    "Application Analyst",
+    "Systems Analyst",
+    "HL7/FHIR Analyst",
+    "AI Healthcare Workflow Analyst"
+  ],
+  "kpis": [
+    { "value": "10+", "label": "Healthcare Workflow Systems", "detail": "Claims, prior authorization, documentation, EHR, and RCM workflows" },
+    { "value": "15+", "label": "Analytics & Research Projects", "detail": "Healthcare BI, clinical research, operations analytics, and informatics projects" },
+    { "value": "Multi-Dept", "label": "Clinical Operations Experience", "detail": "Provider, payer, research, pharmacy, and revenue cycle environments" },
+    { "value": "AI-Assisted", "label": "Healthcare Workflow Projects", "detail": "AI scribe, prompt engineering, analytics support, and human validation" },
+    { "value": "Clinical + RCM", "label": "Operations Coverage", "detail": "Clinical research, claims, denials, authorizations, and payer documentation" }
+  ],
+  "expertise": [
+    { "title": "Clinical & Research Operations", "description": "Clinical workflow support, research coordination, documentation readiness, pharmacovigilance awareness, and GCP-aligned data quality practices." },
+    { "title": "Healthcare Analytics & BI", "description": "SQL, SAS, Python, R, Excel, Power BI, Tableau, HEDIS reporting, care gap analysis, payer-provider analytics, and forecasting support." },
+    { "title": "Healthcare Informatics & EHR Workflows", "description": "EHR/EMR workflows, AdvancedMD, Clinirex EHR, application support, provider dashboards, data validation, and clinical systems alignment." },
+    { "title": "Revenue Cycle & Claims Intelligence", "description": "Claims tracking, CPT, ICD-10, HCPCS, denials, payer portals, prior authorization, patient balance communication, and RCM analytics." },
+    { "title": "AI-Assisted Healthcare Workflow Systems", "description": "AI scribe workflows, prompt engineering, documentation support, healthcare analytics support, AI governance, and human validation." },
+    { "title": "HL7/FHIR Interoperability & Data Standardization", "description": "HL7/FHIR workflows, SNOMED CT mapping, HEDIS, API interoperability, healthcare data validation, and standardized exchange support." }
+  ],
+  "principles": [
+    { "title": "Customer / Patient First Thinking", "example": "Designs workflows around provider usability, patient communication clarity, payer requirements, and care-team follow-through." },
+    { "title": "Ownership", "example": "Tracks claims, authorizations, documentation gaps, and analytics outputs from intake through resolution." },
+    { "title": "Bias for Action", "example": "Turns messy operational problems into dashboards, trackers, workflows, and next-step queues that teams can use immediately." },
+    { "title": "Dive Deep", "example": "Reviews CPT, ICD-10, HCPCS, payer portal notes, EHR records, denial categories, and data validation issues at the source." },
+    { "title": "Data-Driven Decision Making", "example": "Uses healthcare data to support care gap analysis, HEDIS reporting, denials review, productivity visibility, and operational forecasting." },
+    { "title": "Invent & Simplify", "example": "Simplifies superbill, prior authorization, EHR, and claims workflows without removing necessary compliance checkpoints." },
+    { "title": "Cross-Functional Collaboration", "example": "Connects providers, billing teams, research staff, operations leaders, payers, and technical stakeholders around shared workflow signals." },
+    { "title": "Deliver Results", "example": "Focuses on practical healthcare outputs: cleaner documentation, faster follow-up, stronger dashboards, and better workflow accountability." },
+    { "title": "Learn & Be Curious", "example": "Continues building knowledge across healthcare AI, interoperability, clinical research, pharmacy, analytics, and enterprise systems." },
+    { "title": "Compliance-First Mindset", "example": "Keeps HIPAA, HIM/ROI, payer documentation, GCP awareness, and audit readiness visible in workflow design." },
+    { "title": "Human Validation in AI Workflows", "example": "Positions AI as documentation and analytics support, with clinical and operational review before decisions or submissions." }
+  ],
+  "skills": [
+    "EHR/EMR",
+    "AdvancedMD",
+    "Monday.com",
+    "NexHealth",
+    "Weave",
+    "CRM workflows",
+    "HIPAA",
+    "HIM/ROI",
+    "CPT",
+    "ICD-10",
+    "HCPCS",
+    "Prior Authorization",
+    "Claims",
+    "Denials",
+    "SQL",
+    "SAS",
+    "Python",
+    "R",
+    "Excel",
+    "Power BI",
+    "Tableau",
+    "Azure Data Factory",
+    "SSIS",
+    "Snowflake",
+    "HL7",
+    "FHIR",
+    "SNOMED CT",
+    "HEDIS",
+    "API Integration",
+    "Data Validation",
+    "Clinical Research Coordination",
+    "GCP",
+    "AI Scribe Workflows",
+    "Prompt Engineering",
+    "Healthcare AI Governance"
+  ],
+  "experience": [
+    {
+      "role": "Healthcare Business & Clinical Data Analyst",
+      "organization": "Center for Podiatry Care / Aiyan Diabetes Center",
+      "timeline": "Jul 2024 - Feb 2026",
+      "impactPath": "/experience/center-for-podiatry-care",
+      "tags": ["RCM Operations", "Clinical Workflows", "AI Documentation", "EHR/CRM", "HL7/FHIR"],
+      "bullets": [
+        "Combined healthcare business, clinical data, RCM, EHR, payer coordination, and analytics experience across podiatry and diabetes care operations.",
+        "Supported operational visibility across claims, prior authorization, documentation readiness, provider dashboards, and specialty-specific workflows.",
+        "Positioned AI as documentation and analytics workflow support with human validation, clinical review, and compliance-first operating discipline."
+      ],
+      "tools": ["AdvancedMD", "Monday.com", "NexHealth", "Weave", "Power BI", "Tableau", "HL7/FHIR", "CPT/ICD-10", "Payer Portals"],
+      "relatedProjects": [
+        { "title": "Claims Workflow Tracking System", "tags": ["RCM", "Claims", "Workflow"] },
+        { "title": "Vascular Claims Recovery & Denial Root Cause Analysis", "tags": ["RCM", "Denials", "Analytics"] },
+        { "title": "Customized Superbill & AI-Assisted Documentation Workflow", "tags": ["EHR", "AI Workflow", "Documentation"] },
+        { "title": "Skin Graft Authorization & Reimbursement Optimization", "tags": ["Prior Auth", "Payer", "RCM"] },
+        { "title": "Provider Performance & Operational Dashboard Development", "tags": ["Analytics", "Dashboards", "Operations"] }
+      ],
+      "domainPillars": [
+        {
+          "title": "Revenue Cycle & Claims Operations",
+          "items": [
+            "Claims tracking",
+            "Denial analysis",
+            "Timely filing follow-up",
+            "Medical record submission",
+            "Payer documentation requirements",
+            "Vascular claims recovery"
+          ]
+        },
+        {
+          "title": "Clinical Workflow Integration",
+          "items": [
+            "Multi-specialty workflows",
+            "Provider coordination",
+            "Patient intake workflows",
+            "Department-specific processes"
+          ]
+        },
+        {
+          "title": "AI Documentation & Validation",
+          "items": [
+            "AI scribe workflow support",
+            "SOAP note documentation",
+            "Human validation",
+            "EHR documentation readiness"
+          ]
+        },
+        {
+          "title": "Prior Authorization & Payer Coordination",
+          "items": [
+            "Eligibility verification",
+            "Prior authorization workflows",
+            "Payer portal tracking",
+            "Skin graft/graft coverage analysis",
+            "Medical necessity documentation"
+          ]
+        },
+        {
+          "title": "Healthcare Analytics & Dashboards",
+          "items": [
+            "Weekly provider dashboards",
+            "Department-level reports",
+            "Payer-level analysis",
+            "CPT/ICD-10 trend reporting",
+            "Financial forecasting",
+            "Power BI/Tableau dashboards"
+          ]
+        },
+        {
+          "title": "EHR / CRM Workflow Optimization",
+          "items": [
+            "AdvancedMD customization",
+            "Superbill customization",
+            "Monday.com workflow tracking",
+            "NexHealth and Weave coordination",
+            "CRM automation",
+            "EHR data flow support"
+          ]
+        },
+        {
+          "title": "Interoperability & Data Standards",
+          "items": [
+            "HL7/FHIR awareness",
+            "API workflow support",
+            "Structured clinical and operational data",
+            "Data validation and reporting readiness"
+          ]
+        }
+      ]
+    },
+    {
+      "role": "Business Data Analyst",
+      "organization": "Humana",
+      "timeline": "Sep 2023 - Jun 2024",
+      "impactPath": "/experience/humana",
+      "tags": ["HEDIS", "Payer Analytics", "FHIR", "Quality"],
+      "bullets": [
+        "Supported HEDIS reporting, payer-provider analytics, care gap analysis, and healthcare quality reporting workflows.",
+        "Worked with FHIR/HL7 workflow concepts, SNOMED CT mapping, API interoperability, and healthcare data validation.",
+        "Translated quality and provider data into clearer analytics outputs for operational review."
+      ],
+      "tools": ["SQL", "HEDIS", "FHIR", "HL7", "SNOMED CT", "API Validation", "Excel"],
+      "relatedProjects": [
+        { "title": "HEDIS-Style Reporting & Care Gap Analytics", "tags": ["HEDIS", "Analytics", "Quality"] },
+        { "title": "Payer-Provider Data Exchange Support", "tags": ["FHIR", "HL7", "Interoperability"] },
+        { "title": "Claims / Authorization Trend Reporting", "tags": ["Claims", "Authorization", "Reporting"] },
+        { "title": "Healthcare Data Quality & Reconciliation Workflow", "tags": ["Data Quality", "Reconciliation", "Validation"] }
+      ]
+    },
+    {
+      "role": "Business Clinical Data Analyst",
+      "organization": "Andhra Hospitals",
+      "timeline": "2020 - 2022",
+      "impactPath": "/experience/andhra-hospitals",
+      "tags": ["Clinical Data", "SAS", "SQL", "Reporting"],
+      "bullets": [
+        "Analyzed clinical data and supported healthcare reporting, workflow coordination, and data validation activities.",
+        "Used SAS and SQL analytics practices to organize clinical information for reporting and operations review.",
+        "Collaborated with clinical teams to support cleaner patient workflow and documentation visibility."
+      ],
+      "tools": ["SAS", "SQL", "Excel", "Clinical Reporting", "Data Validation"],
+      "relatedProjects": [
+        { "title": "Multi-Site Clinical & Billing Analytics Reporting", "tags": ["Clinical Data", "Billing", "Analytics"] },
+        { "title": "Reimbursement and Patient Balance Reporting", "tags": ["Reimbursement", "Patient Balance", "Reporting"] },
+        { "title": "SQL/SAS-Based Clinical Data Validation", "tags": ["SQL", "SAS", "Validation"] },
+        { "title": "Hospital Operations Reporting Dashboard", "tags": ["Operations", "Dashboard", "Analytics"] }
+      ]
+    },
+    {
+      "role": "Clinical Data Associate",
+      "organization": "Andhra Hospitals",
+      "timeline": "2016 - 2020",
+      "impactPath": "/experience/andhra-hospitals",
+      "tags": ["Clinical Documentation", "Pharmacovigilance", "ADR", "EHR"],
+      "bullets": [
+        "Supported clinical documentation, medication review, pharmacovigilance, ADR reporting, and patient workflow coordination.",
+        "Used Clinirex EHR in clinical data and documentation support workflows.",
+        "Assisted care teams with organized clinical information handling and review-ready documentation practices."
+      ],
+      "tools": ["Clinirex EHR", "Medication Review", "ADR Reporting", "Clinical Documentation"],
+      "relatedProjects": [
+        { "title": "Drug Related Problems in Stroke Patients Research", "tags": ["Research", "Clinical Data", "Patient Safety"] },
+        { "title": "Adverse Drug Reaction / Pharmacovigilance Documentation", "tags": ["Pharmacovigilance", "ADR", "Documentation"] },
+        { "title": "Rational Use of Antibiotics in Hospital Study", "tags": ["Clinical Pharmacy", "Research", "Antibiotics"] },
+        { "title": "Patient Records and Treatment Data Validation", "tags": ["Clinical Data", "EHR", "Validation"] }
+      ]
+    }
+  ],
+  "caseStudies": [
+    { "title": "AI-Assisted Clinical Documentation Workflow", "situation": "Clinical teams needed a structured way to use AI scribe output without weakening review standards.", "task": "Create a documentation support workflow that improved usability while preserving human validation.", "action": "Defined review checkpoints, prompt patterns, documentation fields, and escalation paths for unclear clinical content.", "result": "Established a responsible workflow where AI supported documentation speed and consistency while final review stayed with clinical users." },
+    { "title": "Internal Claims Workflow Tracking System", "situation": "Claims follow-up activity was difficult to monitor across payers, owners, status updates, and aging.", "task": "Improve visibility into claim movement and follow-up priorities.", "action": "Structured a tracker for status, payer actions, denial reasons, owner assignment, aging, and next steps.", "result": "Created clearer operational visibility for RCM follow-up, denial review, and claims accountability." },
+    { "title": "Customized Superbill & Revenue Cycle Optimization", "situation": "Coding and billing review needed cleaner specialty-specific encounter capture.", "task": "Align superbill structure with CPT, ICD-10, HCPCS, payer requirements, and human-reviewed coding support.", "action": "Mapped common services, documentation needs, coding fields, and review checkpoints into a cleaner workflow.", "result": "Reduced ambiguity before submission and supported more consistent revenue cycle documentation." },
+    { "title": "Prior Authorization & Payer Analytics Improvement", "situation": "Prior authorization work required payer-specific tracking and clearer denial reason visibility.", "task": "Analyze authorization patterns and improve workflow handoffs.", "action": "Organized payer criteria, portal tracking, turnaround status, denial categories, and required documentation.", "result": "Improved operational readiness for payer follow-up and prior authorization analytics." },
+    { "title": "Healthcare Operations Analytics & Forecasting Dashboard System", "situation": "Operational leaders needed clearer visibility into volume, productivity, bottlenecks, and forecast signals.", "task": "Create a dashboard-oriented analytics structure for healthcare operations planning.", "action": "Defined metrics for workflow volume, aging, throughput, productivity, denials, and forecast-ready trends.", "result": "Supported more informed planning conversations and repeatable operations review." },
+    { "title": "Clinical Trial Operations & Research Data Coordination", "situation": "Research workflows required consistent study tracking, documentation support, and data quality control.", "task": "Coordinate research operations with GCP-aware documentation discipline.", "action": "Supported study tracking, data checks, protocol awareness, and review-ready documentation workflows.", "result": "Strengthened research coordination and data reliability for clinical trial operations." },
+    { "title": "Vascular Claims Recovery & Denial Root Cause Analysis", "situation": "Vascular claims required focused review to identify preventable denials and recovery opportunities.", "task": "Identify root causes across documentation, coding, payer rules, and follow-up activity.", "action": "Reviewed denial categories, CPT/ICD patterns, payer notes, missing documentation, and recovery priority.", "result": "Created a clearer recovery workflow and denial analysis structure for vascular claims." },
+    { "title": "Skin Graft Authorization & Reimbursement Optimization", "situation": "Skin graft services required strong payer documentation and authorization readiness.", "task": "Improve the authorization and reimbursement review workflow.", "action": "Mapped payer criteria, documentation checkpoints, authorization status, and claim readiness requirements.", "result": "Improved consistency in authorization tracking and reimbursement-focused documentation review." },
+    { "title": "Patient Balance Communication & Collection Workflow", "situation": "Patient balance communication needed clearer outreach ownership and status visibility.", "task": "Design a workflow for balance follow-up that supported patient clarity and operational tracking.", "action": "Structured CRM-supported statuses, outreach priority, communication notes, and follow-up actions.", "result": "Created a more organized patient financial workflow with clearer accountability." },
+    { "title": "HL7/FHIR Healthcare Interoperability & Data Standardization", "situation": "Healthcare data workflows needed standard mapping, validation, and interoperability awareness.", "task": "Outline a practical workflow for standardized data exchange and reporting readiness.", "action": "Used HL7, FHIR, SNOMED CT, API integration, and data validation concepts to define standardization steps.", "result": "Improved clarity around healthcare data quality, mapping, exchange readiness, and analytics usability." },
+    { "title": "Pharmacy Prior Authorization & Denial Analytics Optimization", "situation": "Pharmacy authorization workflows needed better tracking of payer requirements and denial patterns.", "task": "Improve visibility into pharmacy prior authorization and denial analytics.", "action": "Organized criteria, payer portal status, denial reason review, turnaround monitoring, and supporting documentation.", "result": "Created a stronger analytics structure for pharmacy authorization operations and denial prevention." }
+  ],
+  "projects": [
+    {
+      "title": "Claims Workflow Tracking System",
+      "category": "RCM Workflow Application",
+      "description": "Built an internal healthcare claims workflow tracking application for monitoring pending claim actions, missing documentation, payer follow-ups, provider signatures, unresolved tasks, and operational workflow coordination.",
+      "tags": ["React", "Healthcare RCM", "Claims Operations", "Workflow Tracking", "Payer Follow-up"],
+      "tech": ["React", "Healthcare RCM", "Claims Operations", "Workflow Tracking", "Payer Follow-up"],
+      "image": "/projects/claims-tracker.png",
+      "live": "https://claim-tracker--pawansai404.replit.app/login",
+      "github": "#"
+    },
+    {
+      "title": "Pregnancy Quality of Life Analytics Dashboard",
+      "category": "Clinical Research Analytics",
+      "description": "Interactive healthcare analytics dashboard analyzing quality-of-life metrics among pregnant women with comorbidities using WHOQOL-BREF domains, trimester analysis, condition distribution, and high-risk patient segmentation.",
+      "tags": ["Clinical Research", "Healthcare Analytics", "Power BI", "Data Visualization", "Population Health"],
+      "tech": ["Clinical Research", "Healthcare Analytics", "Power BI", "Data Visualization", "Population Health"],
+      "image": "/projects/qol-dashboard.png",
+      "live": "https://pavansaiv06.github.io/qol-pregnancy-dashboard/",
+      "github": "#"
+    },
+    {
+      "title": "Healthcare Supply Chain & Revenue Cycle Dashboard",
+      "category": "Revenue Cycle Analytics",
+      "description": "Healthcare supply chain and revenue cycle analytics dashboard analyzing reimbursement gaps, denial rates, unbilled exposure, operational KPIs, and financial leakage across medical supply workflows.",
+      "tags": ["Revenue Cycle", "Supply Chain", "RCM Analytics", "Denial Management", "Healthcare BI"],
+      "tech": ["Revenue Cycle", "Supply Chain", "RCM Analytics", "Denial Management", "Healthcare BI"],
+      "image": "/projects/supply-chain-dashboard.png",
+      "live": "#",
+      "github": "#"
+    }
+  ],
+  "aiSystem": {
+    "title": "Healthcare Supply Chain & RCM AI Workflow Assistant",
+    "link": "https://chatgpt.com/g/g-69ef61bb88648191a218929790f16544-healthcare-supply-chain-rcm-project-assistant",
+    "description": "Designed an AI-assisted healthcare workflow intelligence system focused on revenue cycle management, claims workflows, denial analysis, operational intelligence, workflow optimization, healthcare analytics support, and AI-assisted operational workflows.",
+    "tags": ["Healthcare AI", "RCM Intelligence", "Prompt Engineering", "Healthcare Operations", "Workflow Automation", "AI Workflows"]
+  },
+  "publication": {
+    "title": "Assessment of Drug Related Problems in Stroke Patients",
+    "publication": "International Research Journal of Pharmacy, 2019",
+    "link": "https://www.researchgate.net/publication/350074875_ASSESSMENT_OF_DRUG_RELATED_PROBLEMS_IN_STROKE_PATIENTS",
+    "description": "Co-authored a clinical research publication focused on identifying and analyzing drug-related problems in stroke patients within a tertiary care hospital setting.",
+    "highlights": [
+      "201 stroke patients analyzed",
+      "163 drug-related problems identified",
+      "Drug interactions represented 42.2% of identified DRPs",
+      "Focused on medication safety, pharmacovigilance, and clinical pharmacy research"
+    ],
+    "tags": ["Clinical Research", "Pharmacovigilance", "Drug Safety", "Stroke Research", "Clinical Data Analysis", "Patient Safety"]
+  },
+  "graduateProjects": [
+    "Metaverse in Healthcare",
+    "Application of Nanotechnology in Breast Cancer",
+    "Adverse Drug Events & Provider Prescribing Errors",
+    "Big Data in Healthcare Informatics",
+    "Alexandria County Analysis",
+    "COVID-19 Impact on Educational Institutions"
+  ],
+  "presentations": [
+    { "title": "Assessing the Rational Use of Antibiotics in Hospital", "tags": ["Clinical Pharmacy", "Antibiotics", "Research"], "details": "Presentation work focused on rational antibiotic use, review discipline, and healthcare quality awareness." },
+    { "title": "Assessment of Drug Related Problems in Stroke Patients", "tags": ["Stroke", "DRP", "Clinical Research"], "details": "Conference-oriented research presentation connected to drug-related problem identification and stroke patient analysis." },
+    { "title": "Metaverse in Healthcare", "tags": ["Innovation", "Healthcare Technology", "Future Care"], "details": "Innovation presentation exploring healthcare use cases for immersive technologies and operational transformation." }
+  ],
+  "academicTraining": [
+    {
+      "title": "AI in Healthcare Training",
+      "description": "Completed national-level workshop/training exposure in Artificial Intelligence in Healthcare.",
+      "tags": ["Healthcare AI", "Clinical Innovation", "Digital Health"],
+      "thumbnail": null
+    },
+    {
+      "title": "Pharmacovigilance & ADR Monitoring Workshops",
+      "description": "Participated in pharmacovigilance, haemovigilance, and adverse event monitoring workshops focused on patient safety and drug safety workflows.",
+      "tags": ["Pharmacovigilance", "ADR Monitoring", "Patient Safety"],
+      "thumbnail": null
+    },
+    {
+      "title": "Clinical Research Industry Conference",
+      "description": "Participated in a national conference focused on current trends and future scope of the clinical research industry.",
+      "tags": ["Clinical Research", "Research Operations", "Healthcare Industry"],
+      "thumbnail": null
+    },
+    {
+      "title": "Rational Use of Antibiotics Poster Presentation",
+      "description": "Presented scientific poster work on assessing the rational use of antibiotics in hospital settings.",
+      "tags": ["Antibiotic Stewardship", "Clinical Pharmacy", "Hospital Research"],
+      "thumbnail": null
+    },
+    {
+      "title": "Pharmacy Practice & Therapeutics Conference",
+      "description": "Participated in international conference activities related to pharmacy practice, therapeutics, and healthcare advancement.",
+      "tags": ["Pharmacy Practice", "Therapeutics", "Healthcare Research"],
+      "thumbnail": null
+    },
+    {
+      "title": "Academic Recognition & Creative Achievement",
+      "description": "Recognized through academic and institutional achievements including Best Theme Photography and professional participation awards.",
+      "tags": ["Academic Recognition", "Communication", "Creative Presentation"],
+      "thumbnail": null
+    }
+  ],
+  "award": {
+    "title": "Top Performing / Enrolling Clinical Research Site",
+    "organization": "SerenaGroup",
+    "description": "Contributed to clinical research operations and enrollment workflows associated with a top-performing clinical research site recognized for operational excellence and research coordination support."
+  },
+  "certifications": {
+    "featured": ["SAS Certified Base Programmer for SAS 9", "CITI Good Clinical Practice (GCP)", "Applications of Machine Learning in Medicine", "AI For Business Leaders Bootcamp - INTL", "Generative AI Bootcamp INTL", "Planning a Generative AI Project - AWS"],
+    "healthcare": ["ICD-10 Coding", "Biomedical Research", "Medrio Training", "Protocol Training", "WHO Introduction to Pharmacovigilance", "Registered Pharmacist", "WES Credential Evaluation"],
+    "technology": ["AWS Analytics", "AI Analytics", "Monday.com Project Management", "Oracle SQL", "MySQL", "Power BI", "Agile Scrum", "Data Science Foundations", "Analytics on SAS"]
+  },
+  "recommendations": [
+    "Stakeholder acknowledgment for vascular claims recovery",
+    "Leadership recognition for operational dashboard improvements",
+    "Team appreciation for EHR workflow standardization",
+    "Placeholder for LinkedIn recommendations"
+  ]
+}

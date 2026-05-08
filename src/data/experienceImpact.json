@@ -1,0 +1,69 @@
+[
+  {
+    "slug": "center-for-podiatry-care",
+    "company": "Center for Podiatry Care / Aiyan Diabetes Center",
+    "role": "Healthcare Business & Clinical Data Analyst",
+    "timeline": "Jul 2024 - Feb 2026",
+    "positioning": "Healthcare operations, RCM, EHR workflow, payer coordination, analytics, and AI-assisted documentation support across podiatry and diabetes care operations.",
+    "metrics": [
+      { "value": "Multi-specialty", "label": "Clinical workflow exposure" },
+      { "value": "RCM + EHR", "label": "Operational systems coverage" },
+      { "value": "Payer-focused", "label": "Authorization and claims workflows" },
+      { "value": "AI-assisted", "label": "Documentation support with human validation" },
+      { "value": "Dashboard-led", "label": "Provider and department reporting" }
+    ],
+    "workflowsHandled": ["Clinical workflows", "Payer workflows", "EHR workflows", "RCM workflows", "AI documentation workflows"],
+    "departmentsSupported": ["Podiatry", "Endocrinology", "Vascular", "Ophthalmology", "Pain management", "Billing/RCM", "Clinical research"],
+    "technologiesUsed": ["AdvancedMD", "Monday.com", "Power BI", "Tableau", "Excel", "FHIR", "HL7", "Payer portals", "EDI", "AI Scribe"],
+    "payerClaimsWorkflows": ["Eligibility verification", "Prior authorization", "Payer portal tracking", "Claims validation", "Medical records submission", "Denial follow-up", "Timely filing"],
+    "aiDocumentationUsage": ["AI scribe workflow support", "SOAP note readiness", "Human validation", "Provider review", "Documentation-to-claims handoff"],
+    "analyticsReporting": ["Provider dashboards", "Department dashboards", "Payer-level analysis", "CPT/ICD trend reporting", "Financial forecasting", "Denial analytics"],
+    "denialsReimbursementExamples": ["Vascular claims recovery", "Skin graft authorization optimization", "Patient balance workflow", "Missing documentation follow-up"],
+    "screenshots": ["/projects/claims-tracker.png", "/projects/supply-chain-dashboard.png"],
+    "businessImpact": ["Improved workflow visibility", "Strengthened claims readiness", "Supported revenue recovery", "Reduced documentation gaps", "Improved reporting consistency"]
+  },
+  {
+    "slug": "humana",
+    "company": "Humana",
+    "role": "Business Data Analyst",
+    "timeline": "Sep 2023 - Jun 2024",
+    "positioning": "Payer-provider analytics experience focused on quality reporting, care gap analysis, data validation, interoperability concepts, and healthcare reporting readiness.",
+    "metrics": [
+      { "value": "HEDIS-style", "label": "Quality reporting support" },
+      { "value": "Care gap", "label": "Analytics focus" },
+      { "value": "FHIR/HL7", "label": "Interoperability awareness" },
+      { "value": "SNOMED CT", "label": "Clinical mapping exposure" }
+    ],
+    "workflowsHandled": ["Payer workflows", "Healthcare quality workflows", "Data validation workflows", "Provider reporting workflows", "Interoperability support workflows"],
+    "departmentsSupported": ["Payer analytics", "Provider operations", "Quality reporting", "Care management", "Data operations"],
+    "technologiesUsed": ["SQL", "Excel", "FHIR", "HL7", "SNOMED CT", "API workflows", "Data validation"],
+    "payerClaimsWorkflows": ["Eligibility and quality data review", "Authorization trend reporting", "Claims-related reporting support", "Payer-provider data exchange", "Data reconciliation"],
+    "aiDocumentationUsage": ["Human validation mindset", "Documentation quality review", "Structured data readiness", "Workflow support framing"],
+    "analyticsReporting": ["HEDIS-style reporting", "Care gap analytics", "Payer-provider analysis", "Healthcare data validation", "Quality reporting outputs"],
+    "denialsReimbursementExamples": ["Claims / authorization trend reporting", "Missing or inconsistent data follow-up", "Data reconciliation workflow"],
+    "screenshots": ["/projects/qol-dashboard.png", "/projects/supply-chain-dashboard.png"],
+    "businessImpact": ["Improved reporting visibility", "Strengthened data validation discipline", "Supported quality analytics readiness", "Improved payer-provider reporting consistency"]
+  },
+  {
+    "slug": "andhra-hospitals",
+    "company": "Andhra Hospitals",
+    "role": "Business Clinical Data Analyst / Clinical Data Associate",
+    "timeline": "2016 - 2022",
+    "positioning": "Clinical data, hospital reporting, pharmacovigilance, medication review, research coordination, and documentation support across hospital operations.",
+    "metrics": [
+      { "value": "Clinical data", "label": "Hospital reporting foundation" },
+      { "value": "SAS + SQL", "label": "Analytics and validation tools" },
+      { "value": "ADR", "label": "Pharmacovigilance documentation" },
+      { "value": "Research", "label": "Clinical pharmacy study support" }
+    ],
+    "workflowsHandled": ["Clinical workflows", "Research workflows", "Medication review workflows", "Patient record workflows", "Hospital reporting workflows"],
+    "departmentsSupported": ["Clinical care teams", "Hospital operations", "Clinical research", "Pharmacy practice", "Patient records"],
+    "technologiesUsed": ["SAS", "SQL", "Excel", "Clinirex EHR", "Clinical reporting", "Data validation"],
+    "payerClaimsWorkflows": ["Patient balance reporting", "Reimbursement reporting support", "Records validation", "Billing analytics reporting"],
+    "aiDocumentationUsage": ["Structured documentation readiness", "Human validation", "Clinical review discipline", "Documentation quality support"],
+    "analyticsReporting": ["Clinical data validation", "Hospital operations reporting", "Multi-site clinical reporting", "Patient balance reporting", "Research data coordination"],
+    "denialsReimbursementExamples": ["Reimbursement and patient balance reporting", "Patient records validation", "Treatment data validation", "Missing data follow-up"],
+    "screenshots": ["/projects/qol-dashboard.png", "/projects/claims-tracker.png"],
+    "businessImpact": ["Improved clinical data visibility", "Strengthened documentation readiness", "Supported research data quality", "Improved reporting consistency", "Supported patient safety documentation"]
+  }
+]

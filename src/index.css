@@ -1,0 +1,192 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-heading: 'Space Grotesk', Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-body: Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background-color: #061021;
+  color: #e2e8f0;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: radial-gradient(circle at top left, rgba(34, 211, 238, 0.14), transparent 32%), radial-gradient(circle at bottom right, rgba(216, 195, 165, 0.08), transparent 30%), #061021;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: transparent;
+  color: #e2e8f0;
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.035em;
+}
+
+p[class*="uppercase"],
+span[class*="uppercase"],
+a[class*="uppercase"] {
+  font-family: var(--font-mono);
+  letter-spacing: 0.12em;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.section-surface {
+  @apply border border-white/10 bg-slate-950/90 backdrop-blur-xl;
+}
+
+.shadow-glow {
+  box-shadow: 0 0 40px rgba(34, 211, 238, 0.14);
+}
+
+.perspective-stage {
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.depth-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+  box-shadow: 0 24px 80px rgba(3, 9, 24, 0.48), 0 0 34px rgba(34, 211, 238, 0.08);
+}
+
+.depth-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background: linear-gradient(135deg, rgba(255,255,255,0.16), transparent 30%, rgba(34,211,238,0.08));
+  opacity: 0.65;
+}
+
+.hero-ring {
+  position: absolute;
+  border: 1px solid rgba(34, 211, 238, 0.2);
+  border-radius: 9999px;
+  will-change: transform;
+  box-shadow: inset 0 0 28px rgba(34, 211, 238, 0.08), 0 0 30px rgba(34, 211, 238, 0.08);
+}
+
+.hero-ring::after {
+  content: '';
+  position: absolute;
+  inset: 12%;
+  border-radius: inherit;
+  border: 1px dashed rgba(216, 195, 165, 0.22);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-mono-premium {
+  font-family: var(--font-mono);
+}
+
+@keyframes healthcare-glow-drift {
+  0%, 100% {
+    transform: translate3d(-8px, 6px, 0) scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate3d(10px, -8px, 0) scale(1.06);
+    opacity: 0.75;
+  }
+}
+
+.animate-healthcare-glow {
+  animation: healthcare-glow-drift 8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.shine-button {
+  position: relative;
+  overflow: hidden;
+}
+
+.shine-button::after {
+  content: '';
+  position: absolute;
+  inset: -40% auto -40% -70%;
+  width: 42%;
+  transform: skewX(-18deg);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.32), transparent);
+  opacity: 0;
+  transition: transform 0.65s ease, opacity 0.35s ease;
+}
+
+.shine-button:hover::after {
+  opacity: 1;
+  transform: translateX(390%) skewX(-18deg);
+}
+
+@media (max-width: 640px) {
+  .perspective-stage {
+    perspective: 900px;
+  }
+
+  .hero-ring {
+    opacity: 0.55;
+    box-shadow: inset 0 0 18px rgba(34, 211, 238, 0.06), 0 0 20px rgba(34, 211, 238, 0.06);
+  }
+
+  .depth-card {
+    box-shadow: 0 18px 48px rgba(3, 9, 24, 0.4), 0 0 22px rgba(34, 211, 238, 0.06);
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .depth-card {
+    will-change: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}

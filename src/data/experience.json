@@ -1,0 +1,23 @@
+[
+  {
+    "role": "Healthcare Systems & Data Intelligence Portfolio",
+    "organization": "Pavan Sai",
+    "period": "Current",
+    "focus": "Healthcare analytics",
+    "summary": "Portfolio focus across clinical operations, healthcare analytics, EHR workflows, revenue cycle intelligence, interoperability, and responsible AI-assisted workflow support."
+  },
+  {
+    "role": "Target Healthcare Analyst Roles",
+    "organization": "Healthcare, payer, research, and health IT teams",
+    "period": "Role alignment",
+    "focus": "Analyst tracks",
+    "summary": "Aligned to Healthcare Data Analyst, Healthcare Business Analyst, Healthcare Informatics Analyst, Clinical Informatics Analyst, RCM Analyst, Claims Analyst, EHR Analyst, Application Analyst, Systems Analyst, HL7/FHIR Analyst, and AI Healthcare Workflow Analyst roles."
+  },
+  {
+    "role": "Clinical Research & Operations Alignment",
+    "organization": "Clinical research and operations environments",
+    "period": "Role alignment",
+    "focus": "Research coordination",
+    "summary": "Aligned to Clinical Research Coordinator and Clinical Research Associate responsibilities through protocol-aware coordination, data quality, documentation support, and GCP-informed workflow practices."
+  }
+]

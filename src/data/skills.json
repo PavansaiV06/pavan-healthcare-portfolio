@@ -1,0 +1,12 @@
+[
+  { "name": "EHR/EMR Workflows", "level": "AdvancedMD, clinical workflows, EHR analysis, application support", "category": "Informatics" },
+  { "name": "Healthcare Operations Tools", "level": "Monday.com, NexHealth, Weave, CRM workflows, workflow tracking", "category": "Operations" },
+  { "name": "Compliance & HIM", "level": "HIPAA, HIM/ROI, documentation readiness, data handling discipline", "category": "Governance" },
+  { "name": "Revenue Cycle Coding", "level": "CPT, ICD-10, HCPCS, superbills, claims, denials, payer portals", "category": "RCM" },
+  { "name": "Prior Authorization", "level": "Authorization tracking, payer criteria review, denial analytics, follow-up workflows", "category": "Payer Ops" },
+  { "name": "Analytics & BI", "level": "SQL, SAS, Python, R, Excel, Power BI, Tableau", "category": "Analytics" },
+  { "name": "Data Engineering", "level": "Azure Data Factory, SSIS, Snowflake, API integration, data validation", "category": "Data" },
+  { "name": "Interoperability Standards", "level": "HL7, FHIR, SNOMED CT, HEDIS, data standardization", "category": "Health IT" },
+  { "name": "Clinical Research", "level": "Clinical research coordination, GCP awareness, research data coordination", "category": "Research" },
+  { "name": "AI Workflow Integration", "level": "AI scribe workflows, healthcare AI governance, prompt engineering, human validation", "category": "AI Support" }
+]

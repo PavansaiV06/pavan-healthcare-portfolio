@@ -1,0 +1,251 @@
+{
+  "featured": [
+    "SAS Certified Base Programmer for SAS 9",
+    "CITI Good Clinical Practice (GCP)",
+    "Diagnosis Coding: Using the ICD-10-CM",
+    "Planning a Generative AI Project",
+    "Generative AI Workshop",
+    "Analyzing and Visualizing Data with Microsoft Power BI"
+  ],
+  "featuredAi": [
+    {
+      "name": "AI For Business Leaders Bootcamp - INTL",
+      "issuer": "GrowthSchool",
+      "certificateHolder": "V N V S SAI PAVAN",
+      "issuedDate": null,
+      "expiry": null,
+      "credentialId": "e6eca0e8-376a-4ba1-9c3a-4262e70237b4",
+      "verificationUrl": "https://learners.growthschool.io/certificate/e6eca0e8-376a-4ba1-9c3a-4262e70237b4",
+      "certificateImage": "/certificates/ai-business-leaders-bootcamp.png",
+      "skills": ["AI Strategy", "Business Leadership", "Healthcare AI Governance", "Workflow Integration"]
+    },
+    {
+      "name": "Generative AI Bootcamp INTL",
+      "issuer": "GrowthSchool",
+      "certificateHolder": "V N V S SAI PAVAN",
+      "issuedDate": null,
+      "expiry": null,
+      "credentialId": "e9f3bc09-341d-437e-9db0-afe5ba086300",
+      "verificationUrl": "https://learners.growthschool.io/certificate/e9f3bc09-341d-437e-9db0-afe5ba086300",
+      "certificateImage": "/certificates/generative-ai-bootcamp.png",
+      "skills": ["Generative AI", "Prompt Engineering", "AI Workflows", "Human Validation"]
+    }
+  ],
+  "categories": [
+    {
+      "id": "clinical-compliance-research",
+      "title": "Clinical, Compliance & Research",
+      "summary": "Clinical research, coding, compliance, pharmacovigilance, and healthcare documentation credentials.",
+      "certifications": [
+        {
+          "name": "CITI Good Clinical Practice (GCP)",
+          "issuer": "CITI Program",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["GCP", "Clinical Research", "Research Compliance", "Human Subjects"]
+        },
+        {
+          "name": "Diagnosis Coding: Using the ICD-10-CM",
+          "issuer": "LinkedIn Learning",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["ICD-10-CM", "Diagnosis Coding", "Medical Coding", "Documentation"]
+        },
+        {
+          "name": "Biomedical Research",
+          "issuer": "CITI Program",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Biomedical Research", "Research Ethics", "Clinical Research"]
+        },
+        {
+          "name": "Medrio Training",
+          "issuer": "Medrio",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["EDC", "Clinical Data", "Research Operations"]
+        },
+        {
+          "name": "Protocol Training",
+          "issuer": "Clinical Research Training",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Protocol Review", "Study Coordination", "GCP"]
+        },
+        {
+          "name": "WHO Introduction to Pharmacovigilance",
+          "issuer": "World Health Organization",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Pharmacovigilance", "Drug Safety", "ADR Reporting"]
+        },
+        {
+          "name": "Registered Pharmacist",
+          "issuer": "Pharmacy Council",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Pharmacy", "Medication Review", "Patient Safety"]
+        },
+        {
+          "name": "WES Credential Evaluation",
+          "issuer": "World Education Services",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Credential Evaluation", "Education Verification"]
+        }
+      ]
+    },
+    {
+      "id": "ai-cloud-healthcare-technology",
+      "title": "AI, Cloud & Healthcare Technology",
+      "summary": "AI workflow, cloud, healthcare technology, project management, and digital operations learning.",
+      "certifications": [
+        {
+          "name": "Applications of Machine Learning in Medicine",
+          "issuer": "Stanford Online",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Machine Learning", "Medicine", "Healthcare AI", "Clinical Applications"]
+        },
+        {
+          "name": "AI For Business Leaders Bootcamp - INTL",
+          "issuer": "GrowthSchool",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": "e6eca0e8-376a-4ba1-9c3a-4262e70237b4",
+          "verificationUrl": "https://learners.growthschool.io/certificate/e6eca0e8-376a-4ba1-9c3a-4262e70237b4",
+          "skills": ["AI Strategy", "Business Leadership", "AI Governance"]
+        },
+        {
+          "name": "Generative AI Bootcamp INTL",
+          "issuer": "GrowthSchool",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": "e9f3bc09-341d-437e-9db0-afe5ba086300",
+          "verificationUrl": "https://learners.growthschool.io/certificate/e9f3bc09-341d-437e-9db0-afe5ba086300",
+          "skills": ["Generative AI", "Prompt Engineering", "Workflow Design"]
+        },
+        {
+          "name": "Planning a Generative AI Project",
+          "issuer": "Amazon Web Services (AWS)",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Generative AI", "AWS", "Project Planning", "AI Governance"]
+        },
+        {
+          "name": "Generative AI Workshop",
+          "issuer": "AI Workshop",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Generative AI", "Prompt Engineering", "AI Workflows"]
+        },
+        {
+          "name": "AWS Analytics",
+          "issuer": "Amazon Web Services (AWS)",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["AWS", "Analytics", "Cloud Data"]
+        },
+        {
+          "name": "AI Analytics",
+          "issuer": "Analytics Training",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["AI Analytics", "Data Analysis", "Decision Support"]
+        },
+        {
+          "name": "Monday.com Project Management",
+          "issuer": "Monday.com",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Project Management", "Workflow Automation", "Operations"]
+        }
+      ]
+    },
+    {
+      "id": "analytics-sql-sas-business",
+      "title": "Analytics, SQL, SAS & Business Skills",
+      "summary": "Business analytics, BI, SQL, SAS, data visualization, and agile delivery credentials.",
+      "certifications": [
+        {
+          "name": "SAS Certified Base Programmer for SAS 9",
+          "issuer": "SAS Institute",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["SAS", "Base Programming", "Data Management", "Analytics"]
+        },
+        {
+          "name": "Analyzing and Visualizing Data with Microsoft Power BI",
+          "issuer": "Microsoft",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Power BI", "Data Visualization", "Business Intelligence", "Dashboards"]
+        },
+        {
+          "name": "Oracle SQL",
+          "issuer": "Oracle",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["SQL", "Oracle", "Relational Databases"]
+        },
+        {
+          "name": "MySQL",
+          "issuer": "MySQL Training",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["SQL", "MySQL", "Database Queries"]
+        },
+        {
+          "name": "Power BI",
+          "issuer": "Microsoft",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Power BI", "BI Reporting", "Analytics"]
+        },
+        {
+          "name": "Agile Scrum",
+          "issuer": "Agile Training",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Agile", "Scrum", "Delivery"]
+        },
+        {
+          "name": "Data Science Foundations",
+          "issuer": "Data Science Training",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["Data Science", "Analytics", "Statistics"]
+        },
+        {
+          "name": "Analytics on SAS",
+          "issuer": "SAS Institute",
+          "issuedDate": null,
+          "expiry": null,
+          "credentialId": null,
+          "skills": ["SAS", "Analytics", "Statistical Reporting"]
+        }
+      ]
+    }
+  ]
+}

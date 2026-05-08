@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Responsible AI Support in Clinical Documentation",
+    "preview": "How AI scribe workflows can support documentation only when paired with clinician review, validation, and governance.",
+    "topic": "AI Workflow"
+  },
+  {
+    "title": "Turning Claims Activity into Operational Intelligence",
+    "preview": "Using claims status, denial reasons, payer behavior, and aging trends to support cleaner revenue cycle decisions.",
+    "topic": "RCM Analytics"
+  },
+  {
+    "title": "Why Interoperability Still Needs Data Validation",
+    "preview": "HL7, FHIR, and standardized terminology are strongest when paired with mapping checks and practical workflow ownership.",
+    "topic": "Interoperability"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "metric": "Clinical",
+    "description": "Operations workflows, documentation support, trial coordination, and research data quality.",
+    "category": "Operations"
+  },
+  {
+    "metric": "Revenue",
+    "description": "Claims tracking, denials review, prior authorization, payer analytics, and patient balance communication.",
+    "category": "RCM"
+  },
+  {
+    "metric": "Data",
+    "description": "Healthcare BI, SQL-based analysis, interoperability standards, validation, and human-reviewed AI workflow support.",
+    "category": "Analytics"
+  }
+]
